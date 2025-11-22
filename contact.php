@@ -3,8 +3,8 @@
 // --- reCAPTCHA v3 configuration ---
 // Prefer environment variables for secrets to avoid committing them to source control.
 // Set RECAPTCHA_SITE_KEY and RECAPTCHA_SECRET_KEY in the system (see README / instructions below).
-$recaptcha_site_key   = getenv('RECAPTCHA_SITE_KEY') ?: '6LdAIw8sAAAAALwiw0AKCbmwuQbq_S_VgZFKZJz5';
-$recaptcha_secret_key = getenv('RECAPTCHA_SECRET_KEY') ?: '6LdAIw8sAAAAAG3o8Sz9XBegel2T545TM5GQRzp4';
+$recaptcha_site_key   = getenv('RECAPTCHA_SITE_KEY') ?: '###';
+$recaptcha_secret_key = getenv('RECAPTCHA_SECRET_KEY') ?: '###';
 
 
 use PHPMailer\PHPMailer\PHPMailer;
@@ -87,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
         $mail->Username = 'etech.afzaal@gmail.com';
-        $mail->Password = 'cble xmvu mhiw xdcp';
+        $mail->Password = '###';
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
         $mail->Port = 587;
         // Use authenticated address as From; set Reply-To to the sender
